@@ -12,6 +12,8 @@ concurrency:
 permissions: {}
 
 env:
+  # Keep build summaries, but do not upload diagnostic build archives.
+  DOCKER_BUILD_RECORD_UPLOAD: "false"
   ARCHITECTURES: '["amd64", "aarch64"]'
   IMAGE_NAME: hassio-yandex-bridge
 
